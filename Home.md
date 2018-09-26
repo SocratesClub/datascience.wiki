@@ -3,10 +3,12 @@ Welcome to the datascience2018 wiki!
 # Homework
 
 ## 第一次作业 
-- cheatsheet_jupyternotebook.pdf
-- cheatsheet_importingdata.pdf
-- cheatsheet_pythonbasics.pdf	
-- cheatsheet_py3.pdf
+- [Jupyter notebook](https://github.com/computational-class/datascience2018/blob/gh-pages/cheatsheet/cheatsheet_jupyternotebook.pdf)
+- [Importing data](https://github.com/computational-class/datascience2018/blob/gh-pages/cheatsheet/cheatsheet_importingdata.pdf)
+- [Python basics](
+https://github.com/computational-class/datascience2018/blob/gh-pages/cheatsheet/cheatsheet_pythonbasics.pdf)	
+- [Python 3](
+https://github.com/computational-class/datascience2018/blob/gh-pages/cheatsheet/cheatsheet_py3.pdf)
 
 	
 ## 可视化部分作业	
