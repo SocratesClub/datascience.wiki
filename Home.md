@@ -1,5 +1,13 @@
 Welcome to the datascience2018 wiki!
 
+
+住房月租金预测大数据赛（付费竞赛） 
+算法竞赛
+中国软件行业协会培训中心
+房月租金预测大数据赛为全国大学生计算机技能应用大赛赛题之一。
+
+http://www.dcjingsai.com/common/cmpt/%E4%BD%8F%E6%88%BF%E6%9C%88%E7%A7%9F%E9%87%91%E9%A2%84%E6%B5%8B%E5%A4%A7%E6%95%B0%E6%8D%AE%E8%B5%9B%EF%BC%88%E4%BB%98%E8%B4%B9%E7%AB%9E%E8%B5%9B%EF%BC%89_%E8%B5%9B%E4%BD%93%E4%B8%8E%E6%95%B0%E6%8D%AE.html
+
 # Homework
 
 ## 第一次作业 
